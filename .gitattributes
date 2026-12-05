@@ -1,0 +1,10 @@
+# ============================================================
+# 批处理脚本：工作区保持 GBK 编码 + CRLF 换行（本机控制台代码页 936）
+#   working-tree-encoding=GBK : 工作区存 GBK，仓库内部转存 UTF-8
+#   eol=crlf                  : 检出时强制 CRLF
+# 注意：working-tree-encoding 是 git 的实验性属性；请勿用其他编辑器
+#       以 UTF-8 覆盖保存这些文件，否则入库字节会错乱。
+# ============================================================
+*.bat text eol=crlf working-tree-encoding=GBK
+*.cmd text eol=crlf working-tree-encoding=GBK
+.gitattributes text eol=lf
