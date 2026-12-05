@@ -11,6 +11,8 @@ Needs to generate some texts to test if my GUI rendering codes good or not. so I
 本项目为python3版本, 还有由suulnnka修改在线版, 使用更加方便:
 https://suulnnka.github.io/BullshitGenerator/index.html
 
+# ---- 以上为原作者的 README ----
+
 ## OpenAI 兼容 API 服务 (server.js)
 
 把本生成器伪装成一个 OpenAI Chat Completions 接口, 任何 OpenAI 兼容客户端
