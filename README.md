@@ -169,7 +169,7 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
----- 以下为原作者的 README ----
+# ---- 以下为原作者的 README ----
 
 下一步计划:
 1. 防止文章过于内容重复
